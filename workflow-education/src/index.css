@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
+
+@font-face {
+  font-family: 'Benzin';
+  src: url('./assets/fonts/Benzin-Regular.woff2') format('woff2'),
+       url('./assets/fonts/Benzin-Regular.woff') format('woff'),
+       url('./assets/fonts/Benzin-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Benzin';
+  src: url('./assets/fonts/Benzin-Medium.woff2') format('woff2'),
+       url('./assets/fonts/Benzin-Medium.woff') format('woff'),
+       url('./assets/fonts/Benzin-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Benzin';
+  src: url('./assets/fonts/Benzin-Semibold.woff2') format('woff2'),
+       url('./assets/fonts/Benzin-Semibold.woff') format('woff'),
+       url('./assets/fonts/Benzin-Semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Benzin';
+  src: url('./assets/fonts/Benzin-Bold.woff2') format('woff2'),
+       url('./assets/fonts/Benzin-Bold.woff') format('woff'),
+       url('./assets/fonts/Benzin-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Benzin';
+  src: url('./assets/fonts/Benzin-ExtraBold.woff2') format('woff2'),
+       url('./assets/fonts/Benzin-ExtraBold.woff') format('woff'),
+       url('./assets/fonts/Benzin-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+
+  --font-sans: 'Lato', sans-serif;
+  --font-display: 'Benzin', sans-serif;
+}
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 6%;
+
+  --border: 0 0% 88%;
+  --input: 0 0% 88%;
+  --ring: 236 94% 49%;
+
+  --card: 0 0% 97%;
+  --card-foreground: 0 0% 6%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 6%;
+
+  --primary: 236 94% 49%; /* #0718f5 */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 0 0% 94%;
+  --secondary-foreground: 0 0% 6%;
+
+  --muted: 0 0% 94%;
+  --muted-foreground: 0 0% 40%;
+
+  --accent: 236 94% 49%;
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-white text-neutral-900;
+  }
+  h1, h2 {
+    font-family: 'Benzin', sans-serif;
+    text-transform: uppercase;
+    line-height: 0.9;
+    letter-spacing: -0.01em;
+  }
+  h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
